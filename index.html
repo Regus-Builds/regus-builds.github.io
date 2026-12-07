@@ -22,8 +22,11 @@
     <a class="site-name" href="/">Noor Haddad</a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#work">Work</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#interests">Interests</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -41,110 +44,100 @@
       </h1>
     </section>
 
-    <!-- Work: the first project is shown wide. Add or remove <li> items freely. -->
-    <section class="section" id="work" aria-labelledby="work-title">
-      <h2 class="section-title" id="work-title">Selected work</h2>
-
-      <ul class="projects">
-        <li class="project project--featured">
-          <a href="#">
-            <div class="project-media">
-              <!-- Replace with: <img src="images/fieldwork.jpg" alt="Describe the image"> -->
-            </div>
-            <div class="project-caption">
-              <h3 class="project-title">
-                <span class="project-name">Fieldwork mobile</span>
-                <span class="project-year">2025</span>
-              </h3>
-              <p class="project-desc">A redesign of the offline survey app that 4,000 ecologists use to log observations in the field.</p>
-            </div>
-          </a>
-        </li>
-
-        <li class="project">
-          <a href="#">
-            <div class="project-media"></div>
-            <div class="project-caption">
-              <h3 class="project-title">
-                <span class="project-name">Tessera design system</span>
-                <span class="project-year">2023</span>
-              </h3>
-              <p class="project-desc">Components and documentation shared by six product teams.</p>
-            </div>
-          </a>
-        </li>
-
-        <li class="project">
-          <a href="#">
-            <div class="project-media"></div>
-            <div class="project-caption">
-              <h3 class="project-title">
-                <span class="project-name">Harbour timetables</span>
-                <span class="project-year">2022</span>
-              </h3>
-              <p class="project-desc">An open-source timetable viewer for the city’s ferry lines.</p>
-            </div>
-          </a>
-        </li>
-
-        <li class="project">
-          <a href="#">
-            <div class="project-media"></div>
-            <div class="project-caption">
-              <h3 class="project-title">
-                <span class="project-name">Kiln Type specimen</span>
-                <span class="project-year">2022</span>
-              </h3>
-              <p class="project-desc">A specimen site for an independent type foundry.</p>
-            </div>
-          </a>
-        </li>
-
-        <li class="project">
-          <a href="#">
-            <div class="project-media"></div>
-            <div class="project-caption">
-              <h3 class="project-title">
-                <span class="project-name">Quiet Mail</span>
-                <span class="project-year">2021</span>
-              </h3>
-              <p class="project-desc">A weekend experiment: an email client that delivers mail twice a day.</p>
-            </div>
-          </a>
-        </li>
-      </ul>
-    </section>
-
     <!-- About -->
     <section class="section" id="about" aria-labelledby="about-title">
       <h2 class="section-title" id="about-title">About</h2>
       <div class="prose">
         <p>I’ve spent the last ten years working where design meets code: sketching interfaces, then building them well enough to ship. I care about fast pages, readable type, and tools that get out of the way.</p>
-        <p>Outside of work I teach an evening course on interface design and spend too long choosing typefaces for small projects like this one.</p>
+        <p>Most of my work is for people who use software in difficult conditions, such as researchers in the field, ferry crews and clinic staff. I like problems where the right answer is usually the simpler one.</p>
       </div>
     </section>
 
-    <!-- Experience: most recent first. -->
-    <section class="section" aria-labelledby="experience-title">
+    <!-- Experience: most recent first. Each entry has years, a title and an optional detail line. -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
       <h2 class="section-title" id="experience-title">Experience</h2>
-      <ol class="timeline">
+      <ol class="entries">
         <li>
-          <span class="timeline-years">2024–now</span>
-          <span>Senior product designer, <span class="timeline-org">Fieldwork</span></span>
+          <span class="entry-years">2024–now</span>
+          <div>
+            <p class="entry-title">Senior product designer, <span class="entry-meta">Fieldwork</span></p>
+            <p class="entry-detail">Lead designer for the offline survey app used by 4,000 ecologists.</p>
+          </div>
         </li>
         <li>
-          <span class="timeline-years">2021–2024</span>
-          <span>Design engineer, <span class="timeline-org">Tessera</span></span>
+          <span class="entry-years">2021–2024</span>
+          <div>
+            <p class="entry-title">Design engineer, <span class="entry-meta">Tessera</span></p>
+            <p class="entry-detail">Built and documented the design system shared by six product teams.</p>
+          </div>
         </li>
         <li>
-          <span class="timeline-years">2019–2021</span>
-          <span>Front-end developer, <span class="timeline-org">Northlight Studio</span></span>
-        </li>
-        <li>
-          <span class="timeline-years">2015–2019</span>
-          <span>BA Interaction Design, <span class="timeline-org">Willem de Kooning Academy</span></span>
+          <span class="entry-years">2019–2021</span>
+          <div>
+            <p class="entry-title">Front-end developer, <span class="entry-meta">Northlight Studio</span></p>
+            <p class="entry-detail">Websites and small tools for cultural and public-sector clients.</p>
+          </div>
         </li>
       </ol>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 class="section-title" id="education-title">Education</h2>
+      <ol class="entries">
+        <li>
+          <span class="entry-years">2021</span>
+          <div>
+            <p class="entry-title">Certificate in Accessible Design, <span class="entry-meta">Open Design Institute</span></p>
+          </div>
+        </li>
+        <li>
+          <span class="entry-years">2015–2019</span>
+          <div>
+            <p class="entry-title">BA Interaction Design, <span class="entry-meta">Rotterdam School of Design</span></p>
+            <p class="entry-detail">Graduation project: a timetable app for low-vision travellers.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Publications: link each title to the article, paper or recording. -->
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <h2 class="section-title" id="publications-title">Publications</h2>
+      <ol class="entries">
+        <li>
+          <span class="entry-years">2025</span>
+          <div>
+            <p class="entry-title"><a href="#">Designing for intermittent connectivity</a></p>
+            <p class="entry-detail">Journal of Interface Studies, vol. 12. With M. de Vries.</p>
+          </div>
+        </li>
+        <li>
+          <span class="entry-years">2024</span>
+          <div>
+            <p class="entry-title"><a href="#">What field researchers taught us about forms</a></p>
+            <p class="entry-detail">Talk at Offline First Conference, Berlin.</p>
+          </div>
+        </li>
+        <li>
+          <span class="entry-years">2023</span>
+          <div>
+            <p class="entry-title"><a href="#">A design system is a set of decisions</a></p>
+            <p class="entry-detail">Essay on my website.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Interests -->
+    <section class="section" id="interests" aria-labelledby="interests-title">
+      <h2 class="section-title" id="interests-title">Interests</h2>
+      <ul class="interests">
+        <li>Type design <span class="entry-meta">I’m slowly drawing a slab serif.</span></li>
+        <li>Teaching <span class="entry-meta">An evening course on interface design.</span></li>
+        <li>Film photography <span class="entry-meta">Mostly harbours, on a 40-year-old camera.</span></li>
+        <li>Long-distance cycling</li>
+      </ul>
     </section>
 
     <!-- Contact -->
